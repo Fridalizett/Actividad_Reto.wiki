@@ -31,7 +31,7 @@ void setup(){
 }
 ```
 En la función void draw es donde se encuentran las condiciones que hacen que el movimiento se realice con las teclas definidas. En caso de que se cumplan dichas condiciones se manda a llamar una función específica para cada dirección de movimiento.
-```
+```C
 //condiciones del programa y llamada a las funciones
 void draw(){
   background(fondo);
@@ -50,7 +50,7 @@ void draw(){
 ```
 
 Definición de la clase y constructor (con el cual haremos el pase de parámetros al crear el objeto). Se definen los atributos para el color, las posiciones y velocidades en x y y respectivamente, al igual que los tamaños.
-```
+```C
 //definición de la clase
 class Figura{
   color c;
@@ -74,7 +74,7 @@ class Figura{
 ```
 
 La función display dibuja nuestro objeto en este caso el elemento a mostrar será una elipse, aquí usamos los atributos como variables.
-```
+```C
 //dibuja el círculo
   void display(){
   stroke(0);
@@ -85,7 +85,7 @@ La función display dibuja nuestro objeto en este caso el elemento a mostrar ser
   }
 ```
 A continuación las funciones drive que fueron descritas para cada dirección de movimiento. Estas funciones son las que generan el movimiento haciendo uso de las posiciones en x y y, al igual que las velocidades. Para evitar que la figura salga de la ventana visible se pone un condicional que limita el rango de movimiento del objeto. Ahí mismo al llegar al borde de cada lado de la ventana se cambiará el color del background actualizándose la variable del color, manteniéndose así hasta que el objeto llegue a otro extremo y cumpla con otra condición.
-```
+```C
 //función mueve con la tecla a
   void drive_a (){
     xpos = xpos - xspeed;
