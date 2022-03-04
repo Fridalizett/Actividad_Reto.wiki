@@ -15,7 +15,7 @@ Cuando el objeto llegue al límite de la pantalla superior, el fondo cambia a co
 Al iniciar la animación, el fondo es de color gris. Cambiará siempre y cuando se cumpla una de las condiciones anteriores.
 
 Para iniciar definimos las variables que usaremos, la primera será para manipular el color del background, la segunda es para nuestro objeto de la clase figura.
-```
+```c
 //variable
 color fondo;
 //variable de tipo clase 
