@@ -15,14 +15,14 @@ Cuando el objeto llegue al límite de la pantalla superior, el fondo cambia a co
 Al iniciar la animación, el fondo es de color gris. Cambiará siempre y cuando se cumpla una de las condiciones anteriores.
 
 Para iniciar definimos las variables que usaremos, la primera será para manipular el color del background, la segunda es para nuestro objeto de la clase figura.
-```c
+```C
 //variable
 color fondo;
 //variable de tipo clase 
 Figura circulo;
 ```
 Continuamos con el void setup, función donde definimos el color inicial del background, se establece el tamaño de la ventana y creamos nuestro objeto de la clase figura haciendo uso del constructor y el pase de parámetros.
-```
+```C
 void setup(){
   fondo = color(160);
   size(680,680);
