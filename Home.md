@@ -127,7 +127,7 @@ A continuación las funciones drive que fueron descritas para cada dirección de
     }
   }
 ```
-Teniendo así el código finalizado para la aplicación 
+Teniendo así el código finalizado para la aplicación, en este código se hizo uso de la definición de clases, atributos y métodos. Dibujar objetos, moverlos y manipularlos a través del teclado, del mismo modo realizar una acción determinada al cumplir con ciertas condiciones, en este caso cambiar el color del background y el movimiento.
 
 
 Video demostrativo de la aplicación:
